@@ -54,7 +54,6 @@ function Name() {
 function Title() {
   return (
     <p className="flex flex-wrap items-center justify-center gap-x-[0.2em] text-[clamp(18px,4.8vw,26px)] leading-[normal] tracking-[-0.02em] text-white lg:justify-start lg:text-[clamp(28px,2.43vw,38px)]">
-      <span>Digital</span>
       <span className="gradient-text [--gradient-angle:146.11deg]">
         Product
       </span>
@@ -62,7 +61,8 @@ function Title() {
       <span className="gradient-text [--gradient-angle:153.95deg]">
         Experience
       </span>
-      <span>Designer</span>
+      <span>Design</span>
+      <span>Engineer</span>
     </p>
   );
 }
