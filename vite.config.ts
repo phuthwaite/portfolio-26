@@ -26,6 +26,8 @@ const oldPages: Record<string, string> = {
   'thewhitecompany/index.html': '/case-studies/twc',
   // until its case study is ready
   'holibob/index.html': '/',
+  // an old blog post on the previous site, still linked to from elsewhere
+  '20-stylish-examples-of-flat-illustrations-in-web-design/index.html': '/',
 }
 const oldPageRedirects = (): Plugin => ({
   name: 'old-page-redirects',
